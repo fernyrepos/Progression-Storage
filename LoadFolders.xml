@@ -48,5 +48,9 @@
 		<li IfModActiveAll="dankpyon.medieval.overhaul,ferny.propscore">1.6/Mods and Shit/MO + More Prop Categories</li>
 		<li IfModActive="ponpeco.PFSF">1.6/Mods and Shit/Ponpeco Furnitures Sci-Fi</li>
 		<li IfModActiveAll="ponpeco.PFSF,ReBuild.COTR.DoorsAndCorners">1.6/Mods and Shit/Ponpeco Furnitures Sci-Fi + ReBuild</li>
+		<li IfModActive="sbz.Bookcase">1.6/Mods and Shit/SBZ Bookcase</li>
+    <li IfModActive="natsuki.manipulatorbeam">1.6/Mods and Shit/Manipulator Beam Emitter</li>
+    <li IfModActiveAll="GMMP.Market,adaptive.storage.framework">1.6/Mods and Shit/Gerrymon Market</li>
+    <li IfModActive="vin.warehouse.storage">1.6/Mods and Shit/Warehouse Storage</li>
   </v1.6>
 </loadFolders>

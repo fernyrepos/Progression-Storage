@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Maximum retrieval seconds at full item variety; dense boxes take longer than open racks. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_CB"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>20</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_CBS"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>3</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_DLR"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>8</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_TLR"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>12</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_DLR"]/label</xpath>
+    <value>
+      <label>Cardboard storage rack</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_TLR"]/label</xpath>
+    <value>
+      <label>Large cardboard storage rack</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_CB" or defName="Vin_CBS" or defName="Vin_DLR" or defName="Vin_TLR"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites Inherit="false">
+        <li>Ferny_CardboardStorage</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <!-- Boxes is available when Medieval Overhaul or Reel Storage is active. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="Ferny_Boxes"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="Ferny_CardboardStorage"]/prerequisites</xpath>
+      <value>
+        <li>Ferny_Boxes</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_WP"]/label</xpath>
+    <value>
+      <label>Large weapon crates</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_WPS"]/label</xpath>
+    <value>
+      <label>Weapon crates</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[defName="Vin_WP" or defName="Vin_WPS"]/researchPrerequisites</xpath>
+    <value>
+      <researchPrerequisites Inherit="false">
+        <li>Ferny_WeaponCrates</li>
+      </researchPrerequisites>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="Ferny_Boxes"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="Ferny_WeaponCrates"]/prerequisites</xpath>
+      <value>
+        <li>Ferny_Boxes</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ResearchProjectDef[defName="Ferny_WeaponRack"]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ResearchProjectDef[defName="Ferny_WeaponCrates"]/prerequisites</xpath>
+      <value>
+        <li>Ferny_WeaponRack</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_WPS"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>5</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Vin_WP"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>10</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+</Patch>

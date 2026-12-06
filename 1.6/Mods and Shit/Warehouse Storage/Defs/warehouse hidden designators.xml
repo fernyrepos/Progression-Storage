@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<VEF.Buildings.HiddenDesignatorsDef>
+		<defName>ProgStorage_WarehouseStorage</defName>
+		<hiddenDesignators>
+			<li>Vin_GR</li>
+			<li>Vin_GRS</li>
+			<li>Vin_MR</li>
+			<li>Vin_MRS</li>
+			<li>Vin_PC</li>
+			<li>Vin_FR</li>
+		</hiddenDesignators>
+	</VEF.Buildings.HiddenDesignatorsDef>
+</Defs>

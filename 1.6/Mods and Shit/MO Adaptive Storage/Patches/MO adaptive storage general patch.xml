@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<Patch>        
+<Patch>
+
+  <!-- Junk and corpse piles are slow to dig through and ugly -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[starts-with(defName, "EEG_JunkPile")]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>60</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[starts-with(defName, "EEG_CorpsePile")]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>30</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+
+  <!-- Corpse piles only ever hold corpses, so scale by fill level instead of item variety -->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[starts-with(defName, "EEG_CorpsePile")]</xpath>
+    <value>
+      <li Class="ProgressionStorage.RetrievalTimeExtension">
+        <scaleByUniqueItems>false</scaleByUniqueItems>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/ThingDef[starts-with(defName, "EEG_JunkPile") or starts-with(defName, "EEG_CorpsePile")]/statBases/Beauty</xpath>
+    <value>
+      <Beauty>-10</Beauty>
+    </value>
+  </Operation>
+        
 
   <!-- Relabels -->
   <Operation Class="PatchOperationReplace">

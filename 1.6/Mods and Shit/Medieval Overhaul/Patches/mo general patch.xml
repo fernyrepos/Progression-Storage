@@ -1147,33 +1147,33 @@
     <operations>
       <li Class="PatchOperationConditional">
         <xpath>Defs/ThingDef[defName="DankPyon_Bale1x2c"]/researchPrerequisites</xpath>
-        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_Bale1x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></match>
-        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_Bale1x2c"]</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></nomatch>
+        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_Bale1x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></match>
+        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_Bale1x2c"]</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></nomatch>
       </li>
       <li Class="PatchOperationConditional">
         <xpath>Defs/ThingDef[defName="DankPyon_HayBale2x2c"]/researchPrerequisites</xpath>
-        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_HayBale2x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></match>
-        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_HayBale2x2c"]</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></nomatch>
+        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_HayBale2x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></match>
+        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_HayBale2x2c"]</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></nomatch>
       </li>
       <li Class="PatchOperationConditional">
         <xpath>Defs/ThingDef[defName="DankPyon_StrawBale1x2c"]/researchPrerequisites</xpath>
-        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale1x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></match>
-        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale1x2c"]</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></nomatch>
+        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale1x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></match>
+        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale1x2c"]</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></nomatch>
       </li>
       <li Class="PatchOperationConditional">
         <xpath>Defs/ThingDef[defName="DankPyon_StrawBale2x2c"]/researchPrerequisites</xpath>
-        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale2x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></match>
-        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale2x2c"]</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></nomatch>
+        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale2x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></match>
+        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_StrawBale2x2c"]</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></nomatch>
       </li>
       <li Class="PatchOperationConditional">
         <xpath>Defs/ThingDef[defName="DankPyon_FlaxBale1x2c"]/researchPrerequisites</xpath>
-        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale1x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></match>
-        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale1x2c"]</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></nomatch>
+        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale1x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></match>
+        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale1x2c"]</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></nomatch>
       </li>
       <li Class="PatchOperationConditional">
         <xpath>Defs/ThingDef[defName="DankPyon_FlaxBale2x2c"]/researchPrerequisites</xpath>
-        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale2x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></match>
-        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale2x2c"]</xpath><value><researchPrerequisites Inherit="false"><li MayRequire="oskarpotocki.vfe.tribals">VFET_Agriculture</li></researchPrerequisites></value></nomatch>
+        <match Class="PatchOperationReplace"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale2x2c"]/researchPrerequisites</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></match>
+        <nomatch Class="PatchOperationAdd"><xpath>Defs/ThingDef[defName="DankPyon_FlaxBale2x2c"]</xpath><value><researchPrerequisites Inherit="false"><li>Ferny_Bales</li></researchPrerequisites></value></nomatch>
       </li>
       <li Class="PatchOperationConditional">
         <xpath>Defs/ThingDef[defName="DankPyon_RackMixed"]/researchPrerequisites</xpath>
@@ -1182,6 +1182,36 @@
       </li>
     </operations>
   </Operation>
+
+  <!-- Retrieval time: smaller storage is quicker to get things out of -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DankPyon_RusticBarrelClosed" or defName="DankPyon_SackClosed" or defName="DankPyon_BundledSack1x1c" or defName="DankPyon_Crate1x1c"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>10</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DankPyon_RusticBarrelStack" or defName="DankPyon_Crate1x2c"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>15</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DankPyon_RusticBarrelBigClosed" or defName="DankPyon_RusticBarrelBigClosedDown" or defName="DankPyon_BundledSack2x2c" or defName="DankPyon_Crate2x2c"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>20</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+
+
+  <!-- Retrieval time: chests -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="DankPyon_RusticChest" or defName="DankPyon_MetalStrongbox" or defName="DankPyon_RoyalChest"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>2.5</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+
 </Patch>
 
         

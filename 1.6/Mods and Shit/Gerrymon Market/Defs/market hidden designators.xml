@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<VEF.Buildings.HiddenDesignatorsDef>
+		<defName>ProgStorage_GerrymonMarket</defName>
+		<hiddenDesignators>
+			<li>GM_WickerTray</li>
+			<li>GM_OpenCrate</li>
+			<li>GM_SingleDisplay1x2c</li>
+			<li>GM_SingleDisplay1x3c</li>
+			<li>GM_CabinetGlass1x3c</li>
+			<li>GM_CabinetGlass1x2c</li>
+			<li>GM_ShelfStore1x2c</li>
+			<li>GM_ShelfStore1x3c</li>
+		</hiddenDesignators>
+	</VEF.Buildings.HiddenDesignatorsDef>
+</Defs>

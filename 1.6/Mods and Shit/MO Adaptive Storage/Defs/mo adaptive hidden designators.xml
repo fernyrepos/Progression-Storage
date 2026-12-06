@@ -49,6 +49,11 @@
 			<li>DankPyon_RusticLogBarrelEmpty</li>
 			<li>DankPyon_RusticComponentBarrelEmpty</li>
 			<li>DankPyon_RusticGrapeBarrelEmpty</li>
+		<!-- Corpse and junk piles -->
+			<!-- <li>EEG_CorpsePileSquare</li>
+			<li>EEG_CorpsePileLong</li>
+			<li>EEG_JunkPileSquare</li>
+			<li>EEG_JunkPileLong</li> -->
 		</hiddenDesignators>
 	</VEF.Buildings.HiddenDesignatorsDef>
 </Defs>

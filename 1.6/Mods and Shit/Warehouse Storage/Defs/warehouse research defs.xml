@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ResearchProjectDef>
+    <defName>Ferny_CardboardStorage</defName>
+    <label>Cardboard</label>
+    <description>Organize goods in cardboard boxes and metal storage racks.</description>
+    <baseCost>400</baseCost>
+    <tab>Main</tab>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>17</researchViewX>
+    <researchViewY>6</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  <ResearchProjectDef>
+    <defName>Ferny_WeaponCrates</defName>
+    <label>Weapon crates</label>
+    <description>Build dedicated crates for storing and organizing weapons.</description>
+    <baseCost>500</baseCost>
+    <tab>Main</tab>
+    <techLevel>Industrial</techLevel>
+    <researchViewX>17</researchViewX>
+    <researchViewY>7</researchViewY>
+    <prerequisites>
+      <li>Smithing</li>
+    </prerequisites>
+  </ResearchProjectDef>
+</Defs>

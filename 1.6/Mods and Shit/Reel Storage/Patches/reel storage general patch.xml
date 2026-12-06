@@ -187,4 +187,26 @@
       <researchPrerequisites><li>Ferny_Shelves</li></researchPrerequisites>
   </value>
   </Operation>
+
+  <!-- Retrieval time: crates and containers -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ReelStorageLargeMetalCrate" or defName="ReelStorageNewLargeWoodCrate"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>15</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ReelStorageMetalCrate" or defName="ReelStorageNewWoodCrate"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>5</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="ReelStorageCargoContainer"]/statBases</xpath>
+    <value>
+      <Ferny_RetrievalTime>50</Ferny_RetrievalTime>
+    </value>
+  </Operation>
+
 </Patch>

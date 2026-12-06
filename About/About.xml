@@ -6,8 +6,14 @@
 	<supportedVersions>
 		<li>1.5</li>
 		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+		</li>
 		<li>
 			<packageId>adaptive.storage.framework</packageId>
 			<displayName>Adaptive Storage Framework</displayName>
@@ -48,5 +54,7 @@
 		<li>eeg.moxasf</li>
 		<li>ponpeco.PFSF</li>
 		<li>ReBuild.COTR.DoorsAndCorners</li>
+		<li>sbz.Bookcase</li>
+		<li>natsuki.manipulatorbeam</li>
 	</loadAfter>
 </ModMetaData>
