@@ -44,4 +44,17 @@
 		</prerequisites>
 	</ResearchProjectDef>
 
+	<ResearchProjectDef>
+		<defName>Ferny_TextileRack</defName>
+		<label>Textile rack</label>
+		<description>Build dedicated racks for storing and organizing textiles.</description>
+		<baseCost>200</baseCost>
+		<tab>Main</tab>
+		<techLevel>Neolithic</techLevel>
+		<researchViewX>16</researchViewX>
+		<researchViewY>7</researchViewY>
+		<prerequisites>
+			<li>Smithing</li>
+		</prerequisites>
+	</ResearchProjectDef>
 </Defs>

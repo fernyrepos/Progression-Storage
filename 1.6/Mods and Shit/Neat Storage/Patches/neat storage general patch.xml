@@ -313,4 +313,23 @@
     </value>
   </Operation>
 
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="sbz_TextileRack"]/researchPrerequisites</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="sbz_TextileRack"]/researchPrerequisites</xpath>
+      <value>
+        <researchPrerequisites Inherit="false">
+          <li>Ferny_TextileRack</li>
+        </researchPrerequisites>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="sbz_TextileRack"]</xpath>
+      <value>
+        <researchPrerequisites Inherit="false">
+          <li>Ferny_TextileRack</li>
+        </researchPrerequisites>
+      </value>
+    </nomatch>
+  </Operation>
 </Patch>

@@ -1,33 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 
-	<!-- Pallets: set research to ReelIndustrialStorage -->
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="sbz_MiniPallet"]</xpath>
-		<value>
-			<researchPrerequisites Inherit="false">
-				<li>ReelIndustrialStorage</li>
-			</researchPrerequisites>
-		</value>
-	</Operation>
-
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="sbz_HalfPallet"]</xpath>
-		<value>
-			<researchPrerequisites Inherit="false">
-				<li>ReelIndustrialStorage</li>
-			</researchPrerequisites>
-		</value>
-	</Operation>
-
-	<Operation Class="PatchOperationAdd">
-		<xpath>Defs/ThingDef[defName="sbz_Pallet"]</xpath>
-		<value>
-			<researchPrerequisites Inherit="false">
-				<li>ReelIndustrialStorage</li>
-			</researchPrerequisites>
-		</value>
-	</Operation>
+	<!-- Pallet research is handled exclusively by the Neat Storage general patch. -->
 
 	<!-- Hide Tall Crate (covered by Reel's Large Crate) -->
 	<!-- <Operation Class="PatchOperationAdd">
