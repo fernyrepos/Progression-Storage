@@ -108,6 +108,13 @@
                 </Operation>
 
 
+<!-- Reel bookshelf is hidden above, but Reel links it to the research benches as a facility, so it stays buildable from the bench gizmo -->
+	<Operation Class="PatchOperationRemove">
+		<success>Always</success>
+		<xpath>Defs/ThingDef[defName="SimpleResearchBench" or defName="HiTechResearchBench"]/comps/li[@Class="CompProperties_AffectedByFacilities"]/linkableFacilities/li[text()="ReelStorageBookshelf"]</xpath>
+	</Operation>
+
+
 <!-- FEEDDANOOB'S ERROR REMOVALS -->
 
 	<Operation Class="PatchOperationSequence">
